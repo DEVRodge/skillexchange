@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Manrope", sans-serif;
+
+  --color-primary: #005dbb;
+  --color-primary-dim: #0051a5;
+  --color-on-primary: #f8f8ff;
+  
+  --color-secondary: #006b66;
+  --color-secondary-container: #79f6ed;
+  --color-on-secondary-container: #005c57;
+
+  --color-tertiary: #914d00;
+  --color-tertiary-container: #ffa454;
+  --color-on-tertiary-container: #562c00;
+
+  --color-surface: #f9f9ff;
+  --color-surface-container: #e8eeff;
+  --color-surface-container-low: #f0f3ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #1b3355;
+  --color-on-surface-variant: #4a6085;
+  
+  --color-outline: #667ba2;
+  --color-outline-variant: #9db3dd;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface antialiased font-sans;
+  }
+}
+
+@layer components {
+  .legal-prose h2 {
+    @apply font-headline font-bold text-xl text-on-surface mt-10 first:mt-0 mb-3;
+  }
+  .legal-prose p {
+    @apply text-on-surface-variant leading-relaxed mb-4 text-[15px];
+  }
+  .legal-prose ul,
+  .legal-prose ol {
+    @apply text-on-surface-variant mb-4 pl-5 text-[15px] space-y-2;
+  }
+  .legal-prose ul {
+    @apply list-disc;
+  }
+  .legal-prose ol {
+    @apply list-decimal;
+  }
+  .legal-prose li {
+    @apply leading-relaxed;
+  }
+  .legal-prose strong {
+    @apply text-on-surface font-semibold;
+  }
+}
